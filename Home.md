@@ -1,9 +1,7 @@
 # Home
 ## Name of the application: EvilHangman
 ## Home page screenshot:
-
-<img src="doc/project4.png">
-
+![](https://ibb.co/NYgvmBW)
 
 3 - 4 sentences about what it does
 Contact Us
