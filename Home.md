@@ -21,7 +21,20 @@ Names of the group members
 <img width="1017" alt="Screenshot 2023-04-28 at 6 23 46 PM" src="https://user-images.githubusercontent.com/59854818/235283347-39eff008-e0a1-4a98-97f1-1c3c6966d234.png">
    5. Open a browser to http://localhost:3000/
    6. Register a user and begin playing!
+<img width="1437" alt="Screenshot 2023-04-28 at 6 28 15 PM" src="https://user-images.githubusercontent.com/59854818/235283404-3a9e340a-c9da-4d35-9257-4d048240f7a7.png">
 
-Include some screen shots.
-Security notes, caveats and disclaimers related to usage of your software
-A release license or copyright to your work
+## Security notes, caveats and disclaimers related to usage of your software
+   1. The challenges: developing securely takes planning, especially when the app is a web app. Developing web applications
+is more complicated than initially thought. Making sure the database was only storing encrypted data was challenging.
+   2. Surprises: The amount of work to get the security features working was more than we expected. 
+   3. Important achievements you are proud of (if there are any you want to highlight): We are proud of the final project.
+In the end, although personally identifiable information is collected, none is stored unless it is first one-way hashed.
+Thus, even if a hacker were to breach the security, no usable information could be obtained. 
+   4. Disappointments (if any):we were disappointed in how difficult it was to find a free system that could perform dynamic analysis.
+      Additional free tools should be developed under GNU for those working on open source projects. 
+   5. Disclaimers/caveats etc: Because we relied heavily on Meteor, if there are inherent flaws in Meteor's implementation,
+the same flaws will affect this program.
+
+@copyright
+
+https://www.gnu.org/licenses/gpl-3.0.en.html
