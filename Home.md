@@ -1,7 +1,8 @@
 # Home
 ## Name of the application: EvilHangman
 ## Home page screenshot:
-<a href="https://ibb.co/NYgvmBW"><img src="https://i.ibb.co/12YgdWR/Screenshot-2023-04-28-at-6-04-09-PM.png" alt="Screenshot-2023-04-28-at-6-04-09-PM" border="0" /></a>
+<img width="1440" alt="Screenshot 2023-04-28 at 6 04 09 PM" src="https://user-images.githubusercontent.com/59854818/235282792-1d75bf81-d5be-4c5e-bb10-84a8d398552b.png">
+
 3 - 4 sentences about what it does
 Contact Us
 Names of the group members
