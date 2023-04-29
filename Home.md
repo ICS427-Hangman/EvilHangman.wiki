@@ -36,5 +36,5 @@ Thus, even if a hacker were to breach the security, no usable information could 
 the same flaws will affect this program.
 
 @copyright
-
+This project is being released under the GNU General Public License v3.
 https://www.gnu.org/licenses/gpl-3.0.en.html
